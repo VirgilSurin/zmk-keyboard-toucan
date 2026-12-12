@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: toucan}
 layers:
   BASE:
-  - '`'
+  - TAB
   - Q
   - W
   - F
@@ -12,20 +12,20 @@ layers:
   - U
   - Y
   - ;
-  - ''''
-  - Caps Word
-  - {t: A, h: LEFT META}
-  - {t: R, h: LEFT ALT}
-  - {t: S, h: LCTRL}
-  - {t: T, h: LEFT SHIFT}
+  - BSPC
+  - LCTRL
+  - A
+  - R
+  - S
+  - T
   - G
   - M
-  - {t: N, h: LEFT SHIFT}
-  - {t: E, h: LCTRL}
-  - {t: I, h: LEFT ALT}
-  - {t: O, h: LEFT META}
-  - {t: ESYM, h: sticky}
-  - Sft+`
+  - N
+  - E
+  - I
+  - O
+  - ''''
+  - {t: LSHFT, h: sticky}
   - Z
   - X
   - C
@@ -36,185 +36,142 @@ layers:
   - ','
   - .
   - /
-  - RIGHT ALT
-  - ESCAPE
+  - {t: RSHFT, h: sticky}
+  - {t: ESC, h: LGUI}
   - {t: SPACE, h: NAV}
   - {t: TAB, h: MOUSE}
-  - {t: RET, h: SYM}
+  - RET
   - {t: BSPC, h: NUM}
-  - {t: DEL, h: FN}
-  NUM:
-  - ''
-  - '['
-  - '7'
-  - '8'
-  - '9'
-  - ']'
-  - Studio Unlock
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ;
-  - '4'
-  - '5'
-  - '6'
-  - '='
-  - ''
-  - LSHFT
-  - LCTRL
-  - LALT
-  - LGUI
-  - ''
-  - ''
-  - '`'
-  - '1'
-  - '2'
-  - '3'
-  - \
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - .
-  - '0'
-  - '-'
-  - ''
-  - {type: held}
-  - ''
-  SYM:
-  - ''
-  - Sft+{
-  - Sft+&
-  - Sft+*
-  - Sft+(
-  - Sft+}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - 'Sft+:'
-  - Sft+$
-  - Sft+%
-  - Sft+^
-  - Sft++
-  - ''
-  - LSHFT
-  - LCTRL
-  - LALT
-  - LGUI
-  - ''
-  - ''
-  - Sft+~
-  - Sft+!
-  - Sft+@
-  - Sft+#
-  - Sft+|
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Sft+(
-  - Sft+)
-  - Sft+_
-  - {type: held}
-  - ''
-  - ''
-  ESYM:
-  - ''
-  - /
-  - 'Sft+:'
-  - Sft+{
-  - Sft+}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - \
-  - ;
-  - Sft+(
-  - Sft+)
-  - Sft+"
-  - ''
-  - Sft+<
-  - Sft+>
-  - ;
-  - 'Sft+:'
-  - {t: BASE, h: toggle, type: held}
-  - ''
-  - Sft+|
-  - 'Sft+:'
-  - '['
-  - ']'
-  - ''''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - (
-  - )
-  - _
-  - ''
-  - ''
-  - ''
+  - {t: SYM, h: sticky}
   NAV:
   - ''
+  - ESC
   - ''
   - ''
   - ''
   - ''
+  - HOME
+  - PG DN
+  - PG UP
+  - END
+  - DEL
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - LGUI
-  - LALT
-  - LCTRL
-  - LSHFT
-  - ''
-  - ''
+  - {t: LGUI, h: sticky}
+  - {t: LALT, h: sticky}
+  - {t: LCTRL, h: sticky}
+  - {t: LSHFT, h: sticky}
+  - Caps Word
+  - BSPC
   - LEFT
   - DOWN
   - UP
   - RIGHT
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - INS
-  - HOME
-  - PG DN
-  - PG UP
-  - ''
+  - Ctl+Z
+  - Ctl+X
+  - Ctl+C
+  - Ctl+V
+  - Ctl+Sft+Z
+  - Ctl+Z
+  - Ctl+X
+  - Ctl+C
+  - Ctl+V
+  - Ctl+Sft+Z
   - ''
   - ''
   - {type: held}
   - ''
   - ''
+  - {t: ▽, type: trans}
+  - ''
+  NUM:
+  - {t: ▽, type: trans}
+  - '*'
+  - '7'
+  - '8'
+  - '9'
+  - '='
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - +
+  - '4'
+  - '5'
+  - '6'
+  - '-'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - /
+  - '1'
+  - '2'
+  - '3'
+  - ':'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - {t: ▽, type: trans}
+  - '0'
+  - {t: ▽, type: trans}
+  - {type: held}
+  - ''
+  SYM:
+  - ''
+  - /
+  - ':'
+  - '{'
+  - '}'
+  - '#'
+  - ^
+  - <
+  - '>'
+  - $
+  - '%'
   - ''
   - ''
+  - \
+  - ;
+  - (
+  - )
+  - '"'
+  - '='
+  - '-'
+  - +
+  - '*'
+  - '!'
+  - ''
+  - ''
+  - '|'
+  - '&'
+  - '['
+  - ']'
+  - ''''
+  - _
+  - '~'
+  - '`'
+  - '@'
+  - '?'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {type: held}
   MOUSE:
   - ''
   - ''
@@ -271,7 +228,7 @@ layers:
   - ''
   - ''
   - ''
-  - Studio Unlock
+  - BT Next
   - ''
   - F4
   - F5
@@ -279,25 +236,47 @@ layers:
   - F11
   - ''
   - VOL DN
-  - PLAY PAUSE
+  - PP
   - MUTE
   - VOL UP
   - ''
-  - BT Next
+  - Studio Unlock
   - ''
   - F1
   - F2
   - F3
   - F12
   - ''
+  - PREV
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - NEXT
   - ''
   - ''
   - {type: held}
+  - ''
+  - ''
+  - {type: held}
+  - ''
+combos:
+- p: [39, 40]
+  k: '&num_word 2'
+  l: [BASE]
+- p: [4, 16]
+  k: '='
+  l: [BASE]
+- p: [3, 15]
+  k: '-'
+  l: [BASE]
+- p: [5, 17]
+  k: _
+  l: [BASE]
+- p: [16, 28]
+  k: ':'
+  l: [BASE]
+- p: [19, 31]
+  k: <
+  l: [BASE]
+- p: [18, 30]
+  k: '>'
+  l: [BASE]
