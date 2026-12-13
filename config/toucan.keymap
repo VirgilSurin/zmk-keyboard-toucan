@@ -4,7 +4,7 @@
  * Idea 1 from the Toucan keyboard layout ideas doc, completed with:
  *  - no home row mods: Ctrl and one-shot Shift on the outer columns,
  *    one-shot GUI/Alt/Ctrl/Shift on the Nav home row (Callum / Seniply)
- *  - common symbols as same-finger vertical combos on Base
+ *  - 21 symbol combos on Base: same-finger vertical pairs, plus rare horizontal pairs
  *  - num-word (urob/zmk-auto-layer): Enter + Backspace together, type digits,
  *    the next non-number key (Space, a letter...) turns it off
  *  - a one-shot Sym layer on the right outer thumb; its left half is the old
@@ -72,7 +72,7 @@ ZMK_CONDITIONAL_LAYER(fn, L_NAV L_NUM, L_FN)
 /* Num-word: Enter + Backspace (right inner and middle thumb). */
 ZMK_COMBO(num_word, &num_word L_NUM, RH0 RH1, L_BASE, 40, 0)
 
-/* Starter set */
+/* Vertical combos */
 ZMK_COMBO(equal, &kp EQUAL, LT1 LM1, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // P + T
 ZMK_COMBO(minus, &kp MINUS, LT2 LM2, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // F + S
 ZMK_COMBO(under, &kp UNDER, LT0 LM0, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // B + G
@@ -80,7 +80,7 @@ ZMK_COMBO(colon, &kp COLON, LM1 LB1, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) /
 ZMK_COMBO(lt,    &kp LT,    RM1 RB1, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // N + H
 ZMK_COMBO(gt,    &kp GT,    RM0 RB0, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // M + K
 
-/* Later set: uncomment the ones you find yourself missing.
+/* More vertical combos */
 ZMK_COMBO(plus,  &kp PLUS,  LT3 LM3, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // W + R
 ZMK_COMBO(amps,  &kp AMPS,  LM0 LB0, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // G + V
 ZMK_COMBO(dqt,   &kp DQT,   LT4 LM4, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // Q + A
@@ -89,7 +89,19 @@ ZMK_COMBO(excl,  &kp EXCL,  LM3 LB3, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) /
 ZMK_COMBO(dllr,  &kp DLLR,  LM2 LB2, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // S + C
 ZMK_COMBO(grave, &kp GRAVE, RT0 RM0, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // J + M
 ZMK_COMBO(bslh,  &kp BSLH,  RM4 RB4, L_BASE, COMBO_TERM_VERT, COMBO_IDLE_VERT) // O + /
-*/
+
+/* Horizontal combos: two neighbouring keys on the same row. These letter pairs are rare
+ * in English, and a tighter 20 ms window plus 150 ms of quiet keeps them from firing mid-word.
+ */
+#define COMBO_TERM_HORZ 20
+#define COMBO_IDLE_HORZ 150
+ZMK_COMBO(star,  &kp STAR,  LT1 LT0, L_BASE, COMBO_TERM_HORZ, COMBO_IDLE_HORZ) // P + B
+ZMK_COMBO(prcnt, &kp PRCNT, LT3 LT2, L_BASE, COMBO_TERM_HORZ, COMBO_IDLE_HORZ) // W + F
+ZMK_COMBO(caret, &kp CARET, LB4 LB3, L_BASE, COMBO_TERM_HORZ, COMBO_IDLE_HORZ) // Z + X
+ZMK_COMBO(pipe,  &kp PIPE,  RT0 RT1, L_BASE, COMBO_TERM_HORZ, COMBO_IDLE_HORZ) // J + L
+ZMK_COMBO(qmark, &kp QMARK, RB0 RB1, L_BASE, COMBO_TERM_HORZ, COMBO_IDLE_HORZ) // K + H
+ZMK_COMBO(at,    &kp AT,    RB2 RB3, L_BASE, COMBO_TERM_HORZ, COMBO_IDLE_HORZ) // , + .
+ZMK_COMBO(tilde, &kp TILDE, RB3 RB4, L_BASE, COMBO_TERM_HORZ, COMBO_IDLE_HORZ) // . + /
 
 /* ------------------------------------------------------------------------ */
 /* Layers                                                                   */
