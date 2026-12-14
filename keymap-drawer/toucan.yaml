@@ -37,26 +37,26 @@ layers:
   - .
   - /
   - {t: RSHFT, h: sticky}
-  - {t: ESC, h: LGUI}
-  - {t: SPACE, h: NAV}
-  - {t: TAB, h: MOUSE}
+  - ESC
+  - SPACE
+  - NAV
   - RET
-  - {t: BSPC, h: NUM}
+  - BSPC
   - {t: SYM, h: sticky}
   NAV:
   - ''
   - ESC
-  - ''
-  - ''
-  - ''
-  - ''
+  - Alt-Tab Swap
+  - Shift Tab
+  - Tab Left
+  - Tab Right
   - HOME
   - PG DN
   - PG UP
   - END
   - DEL
   - ''
-  - ''
+  - {t: Fn, h: hold}
   - {t: LGUI, h: sticky}
   - {t: LALT, h: sticky}
   - {t: LCTRL, h: sticky}
@@ -68,7 +68,7 @@ layers:
   - UP
   - RIGHT
   - ''
-  - ''
+  - {t: Mouse, h: toggle}
   - Ctl+Z
   - Ctl+X
   - Ctl+C
@@ -80,55 +80,12 @@ layers:
   - Ctl+V
   - Ctl+Sft+Z
   - ''
-  - ''
-  - {type: held}
-  - ''
-  - ''
   - {t: ▽, type: trans}
-  - ''
-  NUM:
-  - {t: ▽, type: trans}
-  - '*'
-  - '7'
-  - '8'
-  - '9'
-  - '='
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - +
-  - '4'
-  - '5'
-  - '6'
-  - '-'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - /
-  - '1'
-  - '2'
-  - '3'
-  - ':'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - ''
-  - {t: ▽, type: trans}
-  - '0'
   - {t: ▽, type: trans}
   - {type: held}
-  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   SYM:
   - ''
   - /
@@ -166,11 +123,54 @@ layers:
   - '@'
   - '?'
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Num Word
+  - {type: held}
+  NUM:
+  - {t: ▽, type: trans}
+  - '*'
+  - '7'
+  - '8'
+  - '9'
+  - '='
+  - J
+  - L
+  - U
+  - Y
+  - ;
+  - BSPC
+  - {t: ▽, type: trans}
+  - +
+  - '4'
+  - '5'
+  - '6'
+  - '-'
+  - M
+  - N
+  - E
+  - I
+  - O
+  - ''''
+  - {t: ▽, type: trans}
+  - /
+  - '1'
+  - '2'
+  - '3'
+  - ':'
+  - K
+  - H
+  - ','
+  - .
+  - /
+  - {t: RSHFT, h: sticky}
+  - '0'
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - BSPC
   - {type: held}
   MOUSE:
   - ''
@@ -197,7 +197,7 @@ layers:
   - '&mmv MOVE_UP'
   - '&mmv MOVE_RIGHT'
   - ''
-  - ''
+  - {t: Mouse, h: toggle}
   - ''
   - ''
   - ''
@@ -209,26 +209,26 @@ layers:
   - '&msc SCRL_UP'
   - '&msc SCRL_RIGHT'
   - ''
-  - ''
-  - ''
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - L Click
   - R Click
   - M Click
   FN:
-  - BT Clear All
+  - ''
   - ''
   - F7
   - F8
   - F9
   - F10
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
   - BT Next
+  - ''
+  - ''
+  - Studio Unlock
+  - BT Clear All
+  - {t: ▽, type: trans}
   - ''
   - F4
   - F5
@@ -240,7 +240,7 @@ layers:
   - MUTE
   - VOL UP
   - ''
-  - Studio Unlock
+  - ''
   - ''
   - F1
   - F2
@@ -253,15 +253,12 @@ layers:
   - NEXT
   - ''
   - ''
-  - {type: held}
+  - ''
+  - {t: ▽, type: trans}
   - ''
   - ''
-  - {type: held}
   - ''
 combos:
-- p: [39, 40]
-  k: '&num_word 2'
-  l: [BASE]
 - p: [4, 16]
   k: '='
   l: [BASE]
