@@ -28,5 +28,8 @@ manifest:
     - name: zmk-auto-layer # num-word: a numbers layer that switches itself off
       remote: urob
       revision: v0.3 # keep in sync with the ZMK version
+    - name: zmk-tri-state # Alt-Tab swapper on Nav
+      remote: urob
+      revision: v0.3 # keep in sync with the ZMK version
   self:
     path: config

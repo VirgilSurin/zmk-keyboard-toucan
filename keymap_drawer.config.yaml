@@ -8,6 +8,13 @@ parse_config:
     "&studio_unlock": "Studio Unlock"
     "&bt BT_CLR_ALL": "BT Clear All"
     "&bt BT_NXT": "BT Next"
+    "&swapper": "Alt-Tab Swap"
+    "&kp LS(TAB)": "Shift Tab"
+    "&kp LC(LS(TAB))": "Tab Left"
+    "&kp LC(TAB)": "Tab Right"
+    "&num_word 3": "Num Word"
+    "&tog 4": {t: "Mouse", h: "toggle"}
+    "&mo 5": {t: "Fn", h: "hold"}
     "&mkp LCLK": "L Click"
     "&mkp RCLK": "R Click"
     "&mkp MCLK": "M Click"
