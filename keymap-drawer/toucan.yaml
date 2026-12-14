@@ -12,7 +12,7 @@ layers:
   - U
   - Y
   - ;
-  - BSPC
+  - DEL
   - LCTRL
   - A
   - R
@@ -37,12 +37,55 @@ layers:
   - .
   - /
   - {t: RSHFT, h: sticky}
-  - ESC
+  - {t: Accent, h: sticky}
   - SPACE
   - NAV
   - RET
   - BSPC
   - {t: SYM, h: sticky}
+  WIN:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: Accent, h: Windows}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   NAV:
   - ''
   - ESC
@@ -141,7 +184,7 @@ layers:
   - U
   - Y
   - ;
-  - BSPC
+  - DEL
   - {t: ▽, type: trans}
   - +
   - '4'
@@ -172,6 +215,92 @@ layers:
   - {t: ▽, type: trans}
   - BSPC
   - {type: held}
+  ACC:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - û
+  - ù
+  - î
+  - œ
+  - ''
+  - ''
+  - à
+  - â
+  - ''
+  - ''
+  - ''
+  - ''
+  - è
+  - é
+  - ê
+  - ô
+  - ''
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ç
+  - ''
+  - ''
+  - ''
+  - ''
+  - ë
+  - ï
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  ACCW:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - û
+  - ù
+  - î
+  - œ
+  - ''
+  - ''
+  - à
+  - â
+  - ''
+  - ''
+  - ''
+  - ''
+  - è
+  - é
+  - ê
+  - ô
+  - ''
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ç
+  - ''
+  - ''
+  - ''
+  - ''
+  - ë
+  - ï
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
   MOUSE:
   - ''
   - ''
@@ -234,7 +363,7 @@ layers:
   - F5
   - F6
   - F11
-  - ''
+  - {t: Mac/Win, h: accents}
   - VOL DN
   - PP
   - MUTE
