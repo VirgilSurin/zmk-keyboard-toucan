@@ -1,10 +1,11 @@
 /*
- * Toucan keymap: Colemak-DH, "A-plain"
+ * Toucan keymap: Colemak-DH, "B-plain" (A-plain with held modifiers on Base)
  *
  * Candidate A (Callum / Seniply style) with no tap/hold keys at all:
  *  - every thumb key does one thing: Accent (one-shot), Space, Nav (hold) | Enter, Backspace, Sym (one-shot)
- *  - no home row mods: Ctrl and one-shot Shift on the outer columns,
- *    one-shot GUI/Alt/Ctrl/Shift on the Nav home row
+ *  - held modifiers on the pinky columns: Cmd (left home), Shift (left bottom, also one-shot),
+ *    Alt/Option (right top), Ctrl (right bottom); in Windows mode Cmd -> Ctrl and Ctrl -> Win
+ *  - no home row mods; one-shot GUI/Alt/Ctrl/Shift are also on the Nav home row
  *  - Num = hold Nav and Sym together (conditional layer), 0 on the left outer thumb
  *  - num-word (urob/zmk-auto-layer): tap Sym, then Backspace; type digits,
  *    the next non-number key (Space, a letter...) turns it off
@@ -12,7 +13,7 @@
  *    Shift+Tab to go back, release Nav to pick the window
  *  - French accents: tap the Accent thumb (left outer), then one key: e = é, n = è, a = à...
  *    Shift first for capitals. macOS "ABC" input by default; Fn + M switches to Windows US-International.
- *  - Fn = hold Nav, then hold the left pinky (Ctrl key); Mouse = Nav + left pinky bottom (toggle)
+ *  - Fn = hold Nav, then hold the left pinky (Cmd key); Mouse = Nav + left pinky bottom (toggle)
  *  - 21 symbol combos on Base: same-finger vertical pairs, plus rare horizontal pairs
  *
  * Written with urob/zmk-helpers (https://github.com/urob/zmk-helpers).
@@ -37,7 +38,7 @@
 
 /* Layer indices. Must match the order of the ZMK_LAYER declarations below.
  * NUM sits above NAV and SYM so that holding both shows the digits.
- * WIN is a flag layer (toggled on Fn): it only swaps the Accent thumb to the Windows accents.
+ * WIN (toggled on Fn + M) swaps the Accent thumb to the Windows accents, and Cmd/Ctrl to Ctrl/Win.
  */
 #define L_BASE  0
 #define L_WIN   1
@@ -181,31 +182,31 @@ ZMK_COMBO(tilde, &kp TILDE, RB3 RB4, L_BASE, COMBO_TERM_HORZ, COMBO_IDLE_HORZ) /
 
 ZMK_LAYER(BASE,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    &kp TAB       &kp Q         &kp W         &kp F         &kp P         &kp B             &kp J         &kp L         &kp U         &kp Y         &kp SEMI      &kp DEL
+    &kp TAB       &kp Q         &kp W         &kp F         &kp P         &kp B             &kp J         &kp L         &kp U         &kp Y         &kp SEMI      &kp LALT
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp LCTRL     &kp A         &kp R         &kp S         &kp T         &kp G             &kp M         &kp N         &kp E         &kp I         &kp O         &kp SQT
+    &kp LGUI      &kp A         &kp R         &kp S         &kp T         &kp G             &kp M         &kp N         &kp E         &kp I         &kp O         &kp SQT
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &sk LSHFT     &kp Z         &kp X         &kp C         &kp D         &kp V             &kp K         &kp H         &kp COMMA     &kp DOT       &kp FSLH      &sk RSHFT
+    &sk LSHFT     &kp Z         &kp X         &kp C         &kp D         &kp V             &kp K         &kp H         &kp COMMA     &kp DOT       &kp FSLH      &kp LCTRL
 //╰─────────────┴─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────┴─────────────╯
                                               &sl L_ACC     &kp SPACE     &mo L_NAV         &kp RET       &kp BSPC      &sl L_SYM
 //                                          ╰─────────────┴─────────────┴─────────────╯ ╰─────────────┴─────────────┴─────────────╯
 )
 
-/* Flag layer, toggled with Fn + M: the Accent thumb opens the Windows accents instead of the macOS ones. */
+/* Windows mode, toggled with Fn + M: Windows accents on the Accent thumb, left pinky = Ctrl, right pinky bottom = Win. */
 ZMK_LAYER(WIN,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
     &trans        &trans        &trans        &trans        &trans        &trans            &trans        &trans        &trans        &trans        &trans        &trans
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &trans        &trans        &trans        &trans        &trans        &trans            &trans        &trans        &trans        &trans        &trans        &trans
+    &kp LCTRL     &trans        &trans        &trans        &trans        &trans            &trans        &trans        &trans        &trans        &trans        &trans
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &trans        &trans        &trans        &trans        &trans        &trans            &trans        &trans        &trans        &trans        &trans        &trans
+    &trans        &trans        &trans        &trans        &trans        &trans            &trans        &trans        &trans        &trans        &trans        &kp LGUI
 //╰─────────────┴─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────┴─────────────╯
                                               &sl L_ACCW    &trans        &trans            &trans        &trans        &trans
 //                                          ╰─────────────┴─────────────┴─────────────╯ ╰─────────────┴─────────────┴─────────────╯
 )
 
 /* Hold the Nav thumb. Left: Swap / Shift+Tab / tab left / tab right, one-shot mods, edit keys.
- * Hold Nav + left pinky (Ctrl key) for Fn; Nav + left pinky bottom toggles Mouse.
+ * Hold Nav + left pinky (Cmd key) for Fn; Nav + left pinky bottom toggles Mouse.
  */
 ZMK_LAYER(NAV,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
@@ -237,11 +238,11 @@ ZMK_LAYER(SYM,
  */
 ZMK_LAYER(NUM,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    &trans        &kp STAR      &kp N7        &kp N8        &kp N9        &kp EQUAL         &kp J         &kp L         &kp U         &kp Y         &kp SEMI      &kp DEL
+    &trans        &kp STAR      &kp N7        &kp N8        &kp N9        &kp EQUAL         &kp J         &kp L         &kp U         &kp Y         &kp SEMI      &kp LALT
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &trans        &kp PLUS      &kp N4        &kp N5        &kp N6        &kp MINUS         &kp M         &kp N         &kp E         &kp I         &kp O         &kp SQT
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &trans        &kp FSLH      &kp N1        &kp N2        &kp N3        &kp COLON         &kp K         &kp H         &kp COMMA     &kp DOT       &kp FSLH      &sk RSHFT
+    &trans        &kp FSLH      &kp N1        &kp N2        &kp N3        &kp COLON         &kp K         &kp H         &kp COMMA     &kp DOT       &kp FSLH      &kp LCTRL
 //╰─────────────┴─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────┴─────────────╯
                                               &kp N0        &trans        &trans            &trans        &kp BSPC      &trans
 //                                          ╰─────────────┴─────────────┴─────────────╯ ╰─────────────┴─────────────┴─────────────╯
@@ -286,7 +287,7 @@ ZMK_LAYER(MOUSE,
 //                                          ╰─────────────┴─────────────┴─────────────╯ ╰─────────────┴─────────────┴─────────────╯
 )
 
-/* Hold Nav, then the left pinky (Ctrl key). Bluetooth and Studio keys are on the right; M switches macOS / Windows accents. */
+/* Hold Nav, then the left pinky (Cmd key). Bluetooth and Studio keys are on the right; M switches macOS / Windows mode. */
 ZMK_LAYER(FN,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
     &none         &none         &kp F7        &kp F8        &kp F9        &kp F10           &none         &bt BT_NXT    &none         &none         &studio_unlock &bt BT_CLR_ALL
