@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: toucan}
 layers:
   BASE:
-  - '`'
+  - TAB
   - Q
   - W
   - F
@@ -12,20 +12,20 @@ layers:
   - U
   - Y
   - ;
-  - ''''
-  - Caps Word
-  - {t: A, h: LEFT META}
-  - {t: R, h: LEFT ALT}
-  - {t: S, h: LCTRL}
-  - {t: T, h: LEFT SHIFT}
+  - LALT
+  - LGUI
+  - A
+  - R
+  - S
+  - T
   - G
   - M
-  - {t: N, h: LEFT SHIFT}
-  - {t: E, h: LCTRL}
-  - {t: I, h: LEFT ALT}
-  - {t: O, h: LEFT META}
-  - {t: ESYM, h: sticky}
-  - Sft+`
+  - N
+  - E
+  - I
+  - O
+  - ''''
+  - {t: LSHFT, h: sticky}
   - Z
   - X
   - C
@@ -36,181 +36,267 @@ layers:
   - ','
   - .
   - /
-  - RIGHT ALT
-  - ESCAPE
-  - {t: SPACE, h: NAV}
-  - {t: TAB, h: MOUSE}
-  - {t: RET, h: SYM}
-  - {t: BSPC, h: NUM}
-  - {t: DEL, h: FN}
-  NUM:
-  - ''
-  - '['
-  - '7'
-  - '8'
-  - '9'
-  - ']'
-  - Studio Unlock
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ;
-  - '4'
-  - '5'
-  - '6'
-  - '='
-  - ''
-  - LSHFT
   - LCTRL
-  - LALT
-  - LGUI
-  - ''
-  - ''
-  - '`'
-  - '1'
-  - '2'
-  - '3'
-  - \
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - .
-  - '0'
-  - '-'
-  - ''
-  - {type: held}
-  - ''
-  SYM:
-  - ''
-  - Sft+{
-  - Sft+&
-  - Sft+*
-  - Sft+(
-  - Sft+}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - 'Sft+:'
-  - Sft+$
-  - Sft+%
-  - Sft+^
-  - Sft++
-  - ''
-  - LSHFT
+  - {t: Accent, h: sticky}
+  - SPACE
+  - NAV
+  - RET
+  - BSPC
+  - {t: SYM, h: sticky}
+  WIN:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - LCTRL
-  - LALT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - LGUI
-  - ''
-  - ''
-  - Sft+~
-  - Sft+!
-  - Sft+@
-  - Sft+#
-  - Sft+|
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Sft+(
-  - Sft+)
-  - Sft+_
-  - {type: held}
-  - ''
-  - ''
-  ESYM:
-  - ''
-  - /
-  - 'Sft+:'
-  - Sft+{
-  - Sft+}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - \
-  - ;
-  - Sft+(
-  - Sft+)
-  - Sft+"
-  - ''
-  - Sft+<
-  - Sft+>
-  - ;
-  - 'Sft+:'
-  - {t: BASE, h: toggle, type: held}
-  - ''
-  - Sft+|
-  - 'Sft+:'
-  - '['
-  - ']'
-  - ''''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - (
-  - )
-  - _
-  - ''
-  - ''
-  - ''
+  - {t: Accent, h: Windows}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   NAV:
   - ''
+  - ESC
+  - Alt-Tab Swap
+  - Shift Tab
+  - Tab Left
+  - Tab Right
+  - HOME
+  - PG DN
+  - PG UP
+  - END
+  - DEL
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - LGUI
-  - LALT
-  - LCTRL
-  - LSHFT
-  - ''
-  - ''
+  - {t: Fn, h: hold}
+  - {t: LGUI, h: sticky}
+  - {t: LALT, h: sticky}
+  - {t: LCTRL, h: sticky}
+  - {t: LSHFT, h: sticky}
+  - Caps Word
+  - BSPC
   - LEFT
   - DOWN
   - UP
   - RIGHT
   - ''
+  - {t: Mouse, h: toggle}
+  - Ctl+Z
+  - Ctl+X
+  - Ctl+C
+  - Ctl+V
+  - Ctl+Sft+Z
+  - Ctl+Z
+  - Ctl+X
+  - Ctl+C
+  - Ctl+V
+  - Ctl+Sft+Z
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - INS
-  - HOME
-  - PG DN
-  - PG UP
-  - ''
-  - ''
-  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  SYM:
+  - ''
+  - /
+  - ':'
+  - '{'
+  - '}'
+  - '#'
+  - ^
+  - <
+  - '>'
+  - $
+  - '%'
+  - ''
+  - ''
+  - \
+  - ;
+  - (
+  - )
+  - '"'
+  - '='
+  - '-'
+  - +
+  - '*'
+  - '!'
+  - ''
+  - ''
+  - '|'
+  - '&'
+  - '['
+  - ']'
+  - ''''
+  - _
+  - '~'
+  - '`'
+  - '@'
+  - '?'
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Num Word
+  - {type: held}
+  NUM:
+  - {t: ▽, type: trans}
+  - '*'
+  - '7'
+  - '8'
+  - '9'
+  - '='
+  - J
+  - L
+  - U
+  - Y
+  - ;
+  - LALT
+  - {t: ▽, type: trans}
+  - +
+  - '4'
+  - '5'
+  - '6'
+  - '-'
+  - M
+  - N
+  - E
+  - I
+  - O
+  - ''''
+  - {t: ▽, type: trans}
+  - /
+  - '1'
+  - '2'
+  - '3'
+  - ':'
+  - K
+  - H
+  - ','
+  - .
+  - /
+  - LCTRL
+  - '0'
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - BSPC
+  - {type: held}
+  ACC:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - û
+  - ù
+  - î
+  - œ
+  - ''
+  - ''
+  - à
+  - â
+  - ''
+  - ''
+  - ''
+  - ''
+  - è
+  - é
+  - ê
+  - ô
+  - ''
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ç
+  - ''
+  - ''
+  - ''
+  - ''
+  - ë
+  - ï
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  ACCW:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - û
+  - ù
+  - î
+  - œ
+  - ''
+  - ''
+  - à
+  - â
+  - ''
+  - ''
+  - ''
+  - ''
+  - è
+  - é
+  - ê
+  - ô
+  - ''
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ç
+  - ''
+  - ''
+  - ''
+  - ''
+  - ë
+  - ï
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
   - ''
   - ''
   - ''
@@ -240,7 +326,7 @@ layers:
   - '&mmv MOVE_UP'
   - '&mmv MOVE_RIGHT'
   - ''
-  - ''
+  - {t: Mouse, h: toggle}
   - ''
   - ''
   - ''
@@ -252,52 +338,116 @@ layers:
   - '&msc SCRL_UP'
   - '&msc SCRL_RIGHT'
   - ''
-  - ''
-  - ''
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - L Click
   - R Click
   - M Click
   FN:
-  - BT Clear All
+  - ''
   - ''
   - F7
   - F8
   - F9
   - F10
   - ''
-  - ''
-  - ''
-  - ''
+  - BT Next
   - ''
   - ''
   - Studio Unlock
+  - BT Clear All
+  - {t: ▽, type: trans}
   - ''
   - F4
   - F5
   - F6
   - F11
-  - ''
+  - {t: Mac/Win, h: accents}
   - VOL DN
-  - PLAY PAUSE
+  - PP
   - MUTE
   - VOL UP
   - ''
-  - BT Next
+  - ''
   - ''
   - F1
   - F2
   - F3
   - F12
   - ''
+  - PREV
+  - ''
+  - ''
+  - NEXT
   - ''
   - ''
   - ''
+  - {t: ▽, type: trans}
   - ''
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {type: held}
+combos:
+- p: [4, 16]
+  k: '='
+  l: [BASE]
+- p: [3, 15]
+  k: '-'
+  l: [BASE]
+- p: [5, 17]
+  k: _
+  l: [BASE]
+- p: [16, 28]
+  k: ':'
+  l: [BASE]
+- p: [19, 31]
+  k: <
+  l: [BASE]
+- p: [18, 30]
+  k: '>'
+  l: [BASE]
+- p: [2, 14]
+  k: +
+  l: [BASE]
+- p: [17, 29]
+  k: '&'
+  l: [BASE]
+- p: [1, 13]
+  k: '"'
+  l: [BASE]
+- p: [13, 25]
+  k: '#'
+  l: [BASE]
+- p: [14, 26]
+  k: '!'
+  l: [BASE]
+- p: [15, 27]
+  k: $
+  l: [BASE]
+- p: [6, 18]
+  k: '`'
+  l: [BASE]
+- p: [22, 34]
+  k: \
+  l: [BASE]
+- p: [4, 5]
+  k: '*'
+  l: [BASE]
+- p: [2, 3]
+  k: '%'
+  l: [BASE]
+- p: [25, 26]
+  k: ^
+  l: [BASE]
+- p: [6, 7]
+  k: '|'
+  l: [BASE]
+- p: [30, 31]
+  k: '?'
+  l: [BASE]
+- p: [32, 33]
+  k: '@'
+  l: [BASE]
+- p: [33, 34]
+  k: '~'
+  l: [BASE]
