@@ -12,8 +12,8 @@ layers:
   - U
   - Y
   - ;
-  - DEL
-  - LCTRL
+  - LALT
+  - LGUI
   - A
   - R
   - S
@@ -36,7 +36,7 @@ layers:
   - ','
   - .
   - /
-  - {t: RSHFT, h: sticky}
+  - LCTRL
   - {t: Accent, h: sticky}
   - SPACE
   - NAV
@@ -56,6 +56,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - LCTRL
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -78,8 +79,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - LGUI
   - {t: Accent, h: Windows}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -184,7 +184,7 @@ layers:
   - U
   - Y
   - ;
-  - DEL
+  - LALT
   - {t: ▽, type: trans}
   - +
   - '4'
@@ -208,7 +208,7 @@ layers:
   - ','
   - .
   - /
-  - {t: RSHFT, h: sticky}
+  - LCTRL
   - '0'
   - {t: ▽, type: trans}
   - {type: held}
