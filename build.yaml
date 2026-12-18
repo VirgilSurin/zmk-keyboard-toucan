@@ -38,3 +38,8 @@ include:
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y -DKEYMAP_FILE=${base_dir}/config/variants/b-plain-v2-thumb-shift.keymap
     artifact-name: toucan_left-v2-thumb-shift
+  - board: seeeduino_xiao_ble
+    shield: toucan_left rgbled_adapter nice_view_gem
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DKEYMAP_FILE=${base_dir}/config/variants/b-plain-v3-rework.keymap
+    artifact-name: toucan_left-v3-rework
