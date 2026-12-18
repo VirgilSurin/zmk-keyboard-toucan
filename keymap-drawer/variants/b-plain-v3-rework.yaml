@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: toucan}
 layers:
   BASE:
-  - LCTRL
+  - {t: LSHFT, h: sticky}
   - Q
   - W
   - F
@@ -42,9 +42,9 @@ layers:
   - NAV
   - {t: RET, h: NUM}
   - BSPC
-  - {t: LSHFT, h: sticky}
+  - LCTRL
   WIN:
-  - LGUI
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -85,7 +85,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - LGUI
   NAV:
   - ''
   - ESC
@@ -216,7 +216,7 @@ layers:
   - BSPC
   - {t: ▽, type: trans}
   ACC:
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - ''
   - ''
@@ -257,9 +257,9 @@ layers:
   - ''
   - ''
   - ''
-  - {t: ▽, type: trans}
+  - ''
   ACCW:
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - ''
   - ''
@@ -300,7 +300,7 @@ layers:
   - ''
   - ''
   - ''
-  - {t: ▽, type: trans}
+  - ''
   MOUSE:
   - ''
   - ''

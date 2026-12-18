@@ -2,11 +2,12 @@
  * Toucan keymap: Colemak-DH, "B-plain V3: rework" (B-plain with no bottom-pinky Shift/Ctrl)
  *
  * Changes from B-plain (PR 2), from Virgil's feedback:
- *  - Shift moves to the right outer thumb (hold, or tap for one-shot). Sym moves to the
- *    right pinky top, where Alt was (still one-shot: tap for one symbol, or hold).
+ *  - Shift moves to the left pinky top, where Tab was (hold, or tap for one-shot). Sym moves
+ *    to the right pinky top, where Alt was (still one-shot: tap for one symbol, or hold).
+ *  - Right outer thumb: Ctrl (was Sym); Win key in Windows mode.
  *  - Enter thumb: tap = Enter, hold = Num. Digits under the left hand, no Nav + Sym stretch.
- *  - Left pinky column: Ctrl (top, was Tab), Cmd (home), Alt (bottom, rarely used).
- *    Windows mode: Win, Ctrl, Alt. Right pinky bottom: Tab (was Ctrl).
+ *  - Left pinky column: Shift (top), Cmd (home; Ctrl in Windows mode), Alt (bottom, rarely used).
+ *    Right pinky bottom: Tab (was Ctrl).
  *  - Esc = Q + W combo. No more pinky combos except Q+W; ^ @ ~ move to the top two rows
  *    (L+N, U+E, Y+I), " moves to F+P. # and \ are only on Sym now.
  *
@@ -193,26 +194,26 @@ ZMK_COMBO(qmark, &kp QMARK, RB0 RB1, L_BASE, COMBO_TERM_HORZ, COMBO_IDLE_HORZ) /
 
 ZMK_LAYER(BASE,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    &kp LCTRL     &kp Q         &kp W         &kp F         &kp P         &kp B             &kp J         &kp L         &kp U         &kp Y         &kp SEMI      &sl L_SYM
+    &sk LSHFT     &kp Q         &kp W         &kp F         &kp P         &kp B             &kp J         &kp L         &kp U         &kp Y         &kp SEMI      &sl L_SYM
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &kp LGUI      &kp A         &kp R         &kp S         &kp T         &kp G             &kp M         &kp N         &kp E         &kp I         &kp O         &kp SQT
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &kp LALT      &kp Z         &kp X         &kp C         &kp D         &kp V             &kp K         &kp H         &kp COMMA     &kp DOT       &kp FSLH      &kp TAB
 //╰─────────────┴─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────┴─────────────╯
-                                              &sl L_ACC     &kp SPACE     &mo L_NAV         &ent_num L_NUM RET &kp BSPC &sk LSHFT
+                                              &sl L_ACC     &kp SPACE     &mo L_NAV         &ent_num L_NUM RET &kp BSPC &kp LCTRL
 //                                          ╰─────────────┴─────────────┴─────────────╯ ╰─────────────┴─────────────┴─────────────╯
 )
 
-/* Windows mode, toggled with Fn + M: Windows accents on the Accent thumb, left pinky top = Win, left pinky home = Ctrl. */
+/* Windows mode, toggled with Fn + M: Windows accents on the Accent thumb, left pinky home = Ctrl, Ctrl thumb = Win. */
 ZMK_LAYER(WIN,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    &kp LGUI      &trans        &trans        &trans        &trans        &trans            &trans        &trans        &trans        &trans        &trans        &trans
+    &trans        &trans        &trans        &trans        &trans        &trans            &trans        &trans        &trans        &trans        &trans        &trans
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &kp LCTRL     &trans        &trans        &trans        &trans        &trans            &trans        &trans        &trans        &trans        &trans        &trans
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &trans        &trans        &trans        &trans        &trans        &trans            &trans        &trans        &trans        &trans        &trans        &trans
 //╰─────────────┴─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────┴─────────────╯
-                                              &sl L_ACCW    &trans        &trans            &trans        &trans        &trans
+                                              &sl L_ACCW    &trans        &trans            &trans        &trans        &kp LGUI
 //                                          ╰─────────────┴─────────────┴─────────────╯ ╰─────────────┴─────────────┴─────────────╯
 )
 
@@ -259,29 +260,29 @@ ZMK_LAYER(NUM,
 //                                          ╰─────────────┴─────────────┴─────────────╯ ╰─────────────┴─────────────┴─────────────╯
 )
 
-/* Tap the Accent thumb, then one key (macOS). The Shift thumb passes through, for capitals. */
+/* Tap the Accent thumb, then one key (macOS). Shift (top-left key) passes through, for capitals. */
 ZMK_LAYER(ACC,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    &none         &none         &none         &none         &none         &none             &none         &m_u_circ     &m_u_grave    &m_i_circ     &m_oe         &none
+    &trans        &none         &none         &none         &none         &none             &none         &m_u_circ     &m_u_grave    &m_i_circ     &m_oe         &none
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &none         &m_a_grave    &m_a_circ     &none         &none         &none             &none         &m_e_grave    &m_e_acute    &m_e_circ     &m_o_circ     &none
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &none         &none         &none         &m_c_ced      &none         &none             &none         &none         &m_e_diae     &m_i_diae     &none         &none
 //╰─────────────┴─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────┴─────────────╯
-                                              &trans        &none         &none             &none         &none         &trans
+                                              &trans        &none         &none             &none         &none         &none
 //                                          ╰─────────────┴─────────────┴─────────────╯ ╰─────────────┴─────────────┴─────────────╯
 )
 
 /* Same accents for Windows US-International (Fn + M to switch). */
 ZMK_LAYER(ACCW,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    &none         &none         &none         &none         &none         &none             &none         &w_u_circ     &w_u_grave    &w_i_circ     &w_oe         &none
+    &trans        &none         &none         &none         &none         &none             &none         &w_u_circ     &w_u_grave    &w_i_circ     &w_oe         &none
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &none         &w_a_grave    &w_a_circ     &none         &none         &none             &none         &w_e_grave    &w_e_acute    &w_e_circ     &w_o_circ     &none
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &none         &none         &none         &w_c_ced      &none         &none             &none         &none         &w_e_diae     &w_i_diae     &none         &none
 //╰─────────────┴─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────┴─────────────╯
-                                              &trans        &none         &none             &none         &none         &trans
+                                              &trans        &none         &none             &none         &none         &none
 //                                          ╰─────────────┴─────────────┴─────────────╯ ╰─────────────┴─────────────┴─────────────╯
 )
 
