@@ -1,5 +1,5 @@
 /*
- * Toucan keymap: Colemak-DH, "B-plain V3: rework" (B-plain with no bottom-pinky Shift/Ctrl)
+ * Toucan keymap: Colemak-DH, "C-plain" (B-plain reworked: no bottom-pinky Shift/Ctrl)
  *
  * Changes from B-plain (PR 2), from Virgil's feedback:
  *  - Shift moves to the left pinky top, where Tab was (hold, or tap for one-shot). Sym moves
